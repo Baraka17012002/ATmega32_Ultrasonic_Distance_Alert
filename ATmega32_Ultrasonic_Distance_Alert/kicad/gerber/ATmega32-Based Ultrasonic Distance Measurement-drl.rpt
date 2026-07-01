@@ -1,0 +1,29 @@
+Drill report for ATmega32-Based Ultrasonic Distance Measurement.kicad_pcb
+Created on 2026-06-22T09:00:56
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'ATmega32-Based Ultrasonic Distance Measurement-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (8 holes))
+    T2  0.800mm  0.0315"  (40 holes))
+    T3  0.813mm  0.0320"  (6 holes))
+    T4  0.900mm  0.0354"  (2 holes))
+    T5  1.000mm  0.0394"  (20 holes))
+    T6  1.020mm  0.0402"  (4 holes))
+    T7  1.854mm  0.0730"  (2 holes))
+    T8  3.500mm  0.1378"  (4 holes))
+
+    Total plated holes count 86
+
+
+Drill file 'ATmega32-Based Ultrasonic Distance Measurement-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
